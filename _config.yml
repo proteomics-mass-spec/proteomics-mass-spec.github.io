@@ -253,6 +253,24 @@ markdown: kramdown
 kramdown:
   input: GFM
 
+# Enable MathJax (LaTeX) rendering on all pages;
+# set `mathjax: false` in a page's front matter to disable per page
+mathjax: true
+
+# jekyll-spaceship: all default processors EXCEPT mathjax-processor.
+# MathJax 3 is already loaded site-wide via _includes/extensions/mathjax.html;
+# keeping the processor too would double-load the library and it injects
+# the retired polyfill.io CDN script.
+jekyll-spaceship:
+  processors:
+    - table-processor
+    - plantuml-processor
+    - mermaid-processor
+    - polyfill-processor
+    - media-processor
+    - emoji-processor
+    - element-processor
+
 plugins:
   - jekyll-feed
   - jekyll-seo-tag

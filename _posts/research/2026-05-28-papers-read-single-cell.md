@@ -31,6 +31,10 @@ DEG:
 - Deseq2
 - Limma
 - combat
+- nebula
+- glm
+- glm covariate
+- deseqms
 
 Others:
 - Cell2location
@@ -42,6 +46,11 @@ Normalization:
 - Spanorm
 - Pooling and deconvolution
 - GLMPCA
+- scran
+
+Harmony methods:
+- Seurat CCA/RPCA, Scanorama, fastMNN, LIGER, ComBat-seq, BBKNN, and spatial-aware methods (GraphST, STAligner). Include at least one foundation model baseline (scGPT or Geneformer embeddings).
+
 
 Spatial proteomics
 - MOFA
