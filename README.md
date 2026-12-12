@@ -1,5 +1,3 @@
-# exma23.github.io
-
 Personal knowledge index built with [jekyll-theme-yat](https://github.com/jeffreytse/jekyll-theme-yat), deployed to GitHub Pages via GitHub Actions on every push to `master`.
 
 ## Vietnamese & LaTeX math support
